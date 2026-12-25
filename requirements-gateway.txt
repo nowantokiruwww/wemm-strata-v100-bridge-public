@@ -1,0 +1,3 @@
+tokenizers==1.0.0
+# Optional, only for tests/sdk_check.py:
+# openai>=1.0

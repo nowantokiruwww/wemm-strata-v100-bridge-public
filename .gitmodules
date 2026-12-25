@@ -1,0 +1,6 @@
+[submodule "vendor/Strata"]
+	path = vendor/Strata
+	url = https://github.com/Niko1221/Strata.git
+[submodule "vendor/WeMM-Video"]
+	path = vendor/WeMM-Video
+	url = https://github.com/Tencent/WeMM-Video.git

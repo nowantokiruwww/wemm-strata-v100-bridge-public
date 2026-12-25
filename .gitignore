@@ -1,0 +1,16 @@
+models/
+bin/
+build/
+install*/
+runs/
+strata-runs/
+logs/
+*.gguf
+*.safetensors
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.venv*/
