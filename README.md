@@ -22,3 +22,7 @@ The gateway binds loopback by default and is not hardened for untrusted/public r
 ## License
 
 The original bridge contribution is Apache-2.0; Strata-derived patch portions retain the original MIT terms, and Tencent WeMM and its dependencies retain their upstream licenses. See NOTICE and licenses/. The upstream submodules remain separate; model weights, research media and private raw logs are excluded. Report reproducible issues with synthetic samples and redacted logs only.
+
+## Experimental Codex/Magpie Responses tool bridge (optional)
+
+See [tool bridge instructions and measured limitations](docs/TOOL_BRIDGE.md). This opt-in mode converts function/custom/client tool-search items to the official WeMM tool format, validates the model's generated arguments against declared schemas, and returns Responses SSE items without executing tools itself. It does not turn WeMM into a fully equivalent Codex backend. The original no-tool audio/video adapter remains the default when the opt-in flag is not set.

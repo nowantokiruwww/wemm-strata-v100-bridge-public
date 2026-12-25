@@ -3,3 +3,5 @@ Copyright 2026 The bridge contributors.
 Original adapter implementation is Apache-2.0.
 
 Includes a patch modifying Strata (MIT, Niko1221, pinned commit 69332f62ec804194c8c32070e49c8bf4610a96a8); see licenses/Strata-MIT.txt. Original Strata copyright and license remain in effect for upstream portions, including context lines and modifications derived from upstream code. Do not interpret this project license as relicensing Strata. Original Tencent WeMM-Video is used as external dependency at c076ad2b6b58d5233e5d103f5b0d504755898d1c; see licenses/WeMM-Video-LICENSE.txt. All third-party upstream terms and copyright notices are retained. No model weights, private logs or media are redistributed.
+
+The experimental Responses tool bridge uses Tencent's public chat template downloaded separately from the pinned WeMM-Video-35BA3B model revision 39451f402ac8f81db404bcc951ac2b2d25ae8d6a. The repository does not redistribute that template or model weights. The template remains subject to its original upstream terms. The bridge's original protocol code is Apache-2.0.

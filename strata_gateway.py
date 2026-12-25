@@ -604,6 +604,12 @@ def _build_response(response_id, parsed, engine, run_id, created_at, status=None
 
 base.build_response = _build_response
 
+# Opt-in experimental Responses tool bridge; original media behavior is retained.
+if os.environ.get('STRATA_EXPERIMENTAL_TOOL_BRIDGE') == '1':
+    from tool_gateway_hooks import install
+    install(base, backend, context=CONTEXT, model_id=MODEL_ID,
+            stop_ids=STOP_IDS, done_stats=_done_stats)
+
 
 class Handler(base.Handler):
     server_version = "wemm-strata-bridge/" + base.VERSION
